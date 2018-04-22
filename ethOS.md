@@ -5,7 +5,7 @@
 - Amazonアカウント or Paypalアカウント または クレジットカード
 - メールアドレス
 - USB 3.0 (16GB以上) な USB メモリ
-- Mac or Windows
+- Mac or Windows or Linux
 
 が必要になります。
 
@@ -38,8 +38,10 @@ ethOS License Agreement に同意し、ダウンロードリンクをクリッ�
 
 # ethOS を USB メモリにインストール
 
-予め用意しておいた USB メモリに ethos をインストールする方法について説明します。
-Windows ユーザやより詳しく知りたい方は、 http://ethosdistro.com/kb/#writing-osx を参照してください。
+ここでは Mac OS を使って USB メモリに ethos をインストールする方法について説明します。
+
+> Windows ユーザは http://ethosdistro.com/kb/#writing-windows を参照してください。  
+> Linux ユーザは http://ethosdistro.com/kb/#writing-linux を参照してください。
 
 最新の ethOS の disk イメージ `ethos-{version}.img.xz` を用意します。
 
